@@ -20,6 +20,10 @@ Pull requests to the [Ubermag](https://github.com/ubermag) micromagnetics framew
 - [micromagneticmodel#105](https://github.com/ubermag/micromagneticmodel/pull/105): fix the magneto-elastic energy formula in the docs
 - [ubermag#195](https://github.com/ubermag/ubermag/pull/195): fix `ubermag.debug_info()` crashing when mumax3 is installed
 
+Other micromagnetic simulators:
+
+- [mumax/plus#210](https://github.com/mumax/plus/pull/210): fix the sign of the DMI energy density in the `DmiTensor` docs (under review)
+
 AI agent skills for science:
 
 - [scientific-agent-skills#384](https://github.com/K-Dense-AI/scientific-agent-skills/pull/384): new `mumax3` skill so AI agents can set up and analyse MuMax3 micromagnetic simulations (under review)
