@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Subhrojyoti Mandal: magnonics, micromagnetic simulation and open-source Python tools. Below, a row of spins carries a spin wave from left to right.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#f2f5f9}
+.s{animation:p 2s cubic-bezier(.37,0,.63,1) infinite alternate}
+.s path{stroke:#5fb3c9;stroke-width:3;stroke-linecap:round}
+.s circle{fill:#ffc857}
+.b{fill:#4a6076}
+@keyframes p{from{transform:rotate(calc(-1*var(--a)))}to{transform:rotate(var(--a))}}
+@media (prefers-reduced-motion:reduce){.s{animation-play-state:paused}}
+</style>
+<rect width="1200" height="320" rx="14" fill="#101d2c"/>
+<text x="64" y="92" font-size="52" font-weight="700" letter-spacing="-.5">Subhrojyoti Mandal</text>
+<text x="66" y="138" font-size="25" style="fill:#b4c3d3">Magnonics, micromagnetic simulation and open-source Python tools</text>
+<path d="M50 272H1150" stroke="#2a3c50" stroke-width="1.5"/>
+<g transform="translate(70.0 272)"><g class="s" style="--a:36.0deg;animation-delay:-8.00s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(96.5 272)"><g class="s" style="--a:35.0deg;animation-delay:-7.64s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(123.0 272)"><g class="s" style="--a:33.9deg;animation-delay:-7.27s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(149.5 272)"><g class="s" style="--a:33.0deg;animation-delay:-6.91s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(176.0 272)"><g class="s" style="--a:32.0deg;animation-delay:-6.55s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(202.5 272)"><g class="s" style="--a:31.1deg;animation-delay:-6.18s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(229.0 272)"><g class="s" style="--a:30.2deg;animation-delay:-5.82s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(255.5 272)"><g class="s" style="--a:29.3deg;animation-delay:-5.45s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(282.0 272)"><g class="s" style="--a:28.5deg;animation-delay:-5.09s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(308.5 272)"><g class="s" style="--a:27.6deg;animation-delay:-4.73s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(335.0 272)"><g class="s" style="--a:26.8deg;animation-delay:-4.36s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(361.5 272)"><g class="s" style="--a:26.0deg;animation-delay:-8.00s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(388.0 272)"><g class="s" style="--a:25.3deg;animation-delay:-7.64s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(414.5 272)"><g class="s" style="--a:24.6deg;animation-delay:-7.27s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(441.0 272)"><g class="s" style="--a:23.8deg;animation-delay:-6.91s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(467.5 272)"><g class="s" style="--a:23.2deg;animation-delay:-6.55s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(494.0 272)"><g class="s" style="--a:22.5deg;animation-delay:-6.18s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(520.5 272)"><g class="s" style="--a:21.8deg;animation-delay:-5.82s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(547.0 272)"><g class="s" style="--a:21.2deg;animation-delay:-5.45s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(573.5 272)"><g class="s" style="--a:20.6deg;animation-delay:-5.09s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(600.0 272)"><g class="s" style="--a:20.0deg;animation-delay:-4.73s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(626.5 272)"><g class="s" style="--a:19.4deg;animation-delay:-4.36s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(653.0 272)"><g class="s" style="--a:18.8deg;animation-delay:-8.00s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(679.5 272)"><g class="s" style="--a:18.3deg;animation-delay:-7.64s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(706.0 272)"><g class="s" style="--a:17.8deg;animation-delay:-7.27s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(732.5 272)"><g class="s" style="--a:17.3deg;animation-delay:-6.91s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(759.0 272)"><g class="s" style="--a:16.8deg;animation-delay:-6.55s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(785.5 272)"><g class="s" style="--a:16.3deg;animation-delay:-6.18s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(812.0 272)"><g class="s" style="--a:15.8deg;animation-delay:-5.82s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(838.5 272)"><g class="s" style="--a:15.3deg;animation-delay:-5.45s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(865.0 272)"><g class="s" style="--a:14.9deg;animation-delay:-5.09s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(891.5 272)"><g class="s" style="--a:14.5deg;animation-delay:-4.73s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(918.0 272)"><g class="s" style="--a:14.0deg;animation-delay:-4.36s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(944.5 272)"><g class="s" style="--a:13.6deg;animation-delay:-8.00s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(971.0 272)"><g class="s" style="--a:13.2deg;animation-delay:-7.64s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(997.5 272)"><g class="s" style="--a:12.9deg;animation-delay:-7.27s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(1024.0 272)"><g class="s" style="--a:12.5deg;animation-delay:-6.91s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(1050.5 272)"><g class="s" style="--a:12.1deg;animation-delay:-6.55s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(1077.0 272)"><g class="s" style="--a:11.8deg;animation-delay:-6.18s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(1103.5 272)"><g class="s" style="--a:11.4deg;animation-delay:-5.82s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+<g transform="translate(1130.0 272)"><g class="s" style="--a:11.1deg;animation-delay:-5.45s"><path d="M0 0V-64"/><circle cy="-64" r="4.5"/></g><circle class="b" r="2.5"/></g>
+</svg>
