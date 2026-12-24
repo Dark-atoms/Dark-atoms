@@ -27,7 +27,7 @@ It is tested, citable and open to pull requests. Two people from outside the pro
 | [**dc-motor-pid-control**](https://github.com/Dark-atoms/dc-motor-pid-control) | Closed-loop motor drive: Hall-sensor RPM, 2 kHz H-bridge PWM with dead time, PID tuned over serial, and a washing machine controller built on it | Arduino, C++ |
 | [**transformer-design**](https://github.com/Dark-atoms/transformer-design) | Designs a small transformer from its ratings: core size, laminations, turns, wire gauge and window fit | Python, Jupyter |
 | [**ev-range-estimation**](https://github.com/Dark-atoms/ev-range-estimation) | Estimates electric car range in cold and mild weather from battery, speed, acceleration and weight, using 194 cars | MATLAB |
-| [**waldo-location**](https://github.com/Dark-atoms/waldo-location) | Genetic algorithm that finds a short search path through 68 known Waldo locations | Python, Jupyter |
+| [**waldo-location**](https://github.com/Dark-atoms/waldo-location) | Finds the shortest path through 68 places where Waldo was hiding, with proof, and a plan for searching a new book | Python, Jupyter |
 
 ## Upstream contributions
 
