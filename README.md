@@ -2,20 +2,20 @@
 
 I'm an Electrical & Electronic Engineering graduate from **KUET** in Khulna, Bangladesh. I simulate spin waves on the GPU, write the Python tools I need to analyse them, and send fixes to the micromagnetics software I use.
 
-[mx3sw on GitHub](https://github.com/Dark-atoms/mumax3-spinwave-tools) · [Cite mx3sw](https://doi.org/10.5281/zenodo.24375849) · [LinkedIn](https://linkedin.com/in/subhrojyoti-mandal-20a285241)
+[mx3sw on GitHub](https://github.com/Dark-atoms/mumax3-spinwave-tools) · [mx3sw on PyPI](https://pypi.org/project/mx3sw/) · [Cite mx3sw](https://doi.org/10.5281/zenodo.24375849) · [LinkedIn](https://linkedin.com/in/subhrojyoti-mandal-20a285241)
 
 ## Featured: mx3sw
 
 <a href="https://github.com/Dark-atoms/mumax3-spinwave-tools/blob/main/examples/tutorial.ipynb"><img src="https://raw.githubusercontent.com/Dark-atoms/mumax3-spinwave-tools/main/docs/images/dispersion.svg" alt="Spin-wave dispersion from a 2D FFT, following the exchange theory curve" width="420" align="right"></a>
 
-[**mumax3-spinwave-tools**](https://github.com/Dark-atoms/mumax3-spinwave-tools) turns raw [MuMax3](https://mumax.github.io/) output into spin-wave results.
+[**mumax3-spinwave-tools**](https://github.com/Dark-atoms/mumax3-spinwave-tools) turns raw [MuMax3](https://mumax.github.io/) output into spin-wave results. Install it with `pip install mx3sw`.
 
 - Reads `table.txt` and OVF files into pandas and NumPy
 - Finds FMR peaks, even with uneven save times
 - Maps the dispersion f(k) and compares it with theory
 - Fits the Kittel formula to get Mₛ
 
-It is tested, citable and open to pull requests. Two people from outside the project have already added features.
+It is tested, citable and open to pull requests. Four people from outside the project have already contributed.
 
 <br clear="both">
 
