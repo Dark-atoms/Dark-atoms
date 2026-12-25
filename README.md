@@ -40,6 +40,7 @@ These pull requests are open and under review.
 | [ubermag/discretisedfield #552](https://github.com/ubermag/discretisedfield/pull/552) | Allow renaming point columns of line profiles that are not 3D |
 | [ubermag/ubermag #195](https://github.com/ubermag/ubermag/pull/195) | Stop `debug_info()` crashing when mumax3 is installed |
 | [ubermag/micromagneticmodel #105](https://github.com/ubermag/micromagneticmodel/pull/105) | Correct the magneto-elastic energy formula in the docs |
+| [mumax/plus #214](https://github.com/mumax/plus/pull/214) | Cancel the stray field of the magnetic charges at the ends of a magnet, so that a short strip behaves like an infinitely long one |
 | [mumax/plus #210](https://github.com/mumax/plus/pull/210) | Correct the sign of the DMI energy density in the docs |
 | [K-Dense-AI/scientific-agent-skills #384](https://github.com/K-Dense-AI/scientific-agent-skills/pull/384) | Add a `mumax3` skill for setting up and analysing simulations |
 
